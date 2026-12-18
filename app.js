@@ -123,8 +123,8 @@ function showProperty(slug, imageOverride) {
   document.getElementById('modalLocation').textContent = `⌖  ${p.location}`;
   document.getElementById('modalPrice').textContent = p.price;
   document.getElementById('modalDetails').textContent = p.details;
-  document.getElementById('modalWhatsapp').textContent = 'Email Profilledworld Homes about this property';
-  document.getElementById('modalWhatsapp').href = `mailto:zitaholdings311@gmail.com?subject=${encodeURIComponent(`Inquiry: ${p.title}`)}`;
+  document.getElementById('modalWhatsapp').textContent = 'Call Realtor Adun about this property';
+  document.getElementById('modalWhatsapp').href = 'tel:+2348135033979';
   modal.show();
 }
 
