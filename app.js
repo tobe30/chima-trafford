@@ -1,73 +1,60 @@
 const properties = [
   {
-    title: 'Multi-unit Bungalow Compound',
-    subtitle: 'Residential property with redevelopment potential',
-    location: 'Life Camp, Abuja',
-    price: '₦500,000,000',
-    numeric: 500,
-    type: 'Redevelopment',
-    status: 'FOR SALE',
-    beds: '6 beds + studio',
-    baths: '3 units',
-    size: '1,100 sqm',
-    image: 'assets/life-camp-aerial.jpeg',
-    slug: 'life-camp-compound',
-    details: '1 unit 3-bedroom bungalow · 1 unit 2-bedroom bungalow plus studio apartment · 1 unit 1-bedroom bungalow · Gate house · Rear back space.\n\nRedevelopment potential: luxury terraces, luxury semi-detached houses, contemporary detached house, and more.\n\nTitle: C of O / R of O · Size: 1,100 sqm · Listed price: ₦500,000,000. Professional fee of 5% applies.'
+    title: 'Greater Taf City Duplex', location: 'New Airport Road, Port Harcourt, Rivers',
+    price: '₦97,000,000', numeric: 97, type: 'Duplex', status: 'ARCHIVED',
+    beds: '4 beds', baths: '5 baths', size: '465 sqm', image: 'assets/property-lekki.jpg',
+    slug: 'greater-taf-city', details: 'Past advertisement for a four-bedroom semi-detached duplex with five bathrooms and two parking spaces. The source marks it unavailable. Image is illustrative.',
+    source: 'https://nigeriapropertycentre.com/for-sale/houses/semi-detached-duplexes/rivers/port-harcourt/2133640-greater-taf-city'
   },
   {
-    title: '8-bedroom Standalone Duplex',
-    location: '14, Yalinga Street, Wuse 2, Abuja',
-    price: '₦1,400,000,000',
-    numeric: 1400,
-    type: 'Duplex',
-    status: 'FOR SALE',
-    beds: '8 beds',
-    baths: '3 living rooms',
-    size: '649.73 sqm',
-    image: 'assets/wuse-2-front.jpeg',
-    gallery: ['assets/wuse-2-front.jpeg', 'assets/wuse-2-courtyard-1.jpeg', 'assets/wuse-2-courtyard-2.jpeg', 'assets/wuse-2-gate-1.jpeg', 'assets/wuse-2-gate-2.jpeg', 'assets/wuse-2-exterior.jpeg'],
-    slug: 'wuse-2-duplex',
-    details: '8-bedroom standalone duplex with 3 spacious living rooms.\n\nLocation: 14, Yalinga Street off Adetokunbo Ademola Crescent, Wuse 2, Abuja.\n\nLand size: 649.73 sqm · Price: ₦1,400,000,000 · Title: Right of Occupancy (R of O).\n\nNot located in an estate.'
+    title: 'Boings Mega City Land', location: 'Igwrutta Ali, Port Harcourt, Rivers',
+    price: '₦1,400,000–₦1,800,000 per plot', numeric: 1.4, type: 'Land', status: 'ARCHIVED',
+    beds: 'Mixed use', baths: 'Land', size: '350–450 sqm', image: 'assets/nigeria-cleared-land.jpg',
+    slug: 'boings-mega-city', details: 'Past advertisement for mixed-use land. The advertised sizes were 350 sqm and 450 sqm. The source marks it unavailable. Image is illustrative.',
+    source: 'https://nigeriapropertycentre.com/for-sale/land/mixed-use-land/rivers/port-harcourt/1815469-boings-mega-city-thoughtfully-designed'
   },
   {
-    title: '4 Bedroom Detached Duplex', location: 'Lekki Phase 1, Lagos', price: '₦185,000,000', numeric: 185,
-    type: 'Duplex', status: 'SAMPLE LISTING', beds: '4 beds', baths: '5 baths', size: '420 sqm',
-    image: 'https://images.nigeriapropertycentre.com/properties/images/3216700/06921da41444bc-luxury-5-bedroom-smart-home-with-swimming-pool-and-bq-detached-duplexes-for-sale-lekki-lagos.jpeg', slug: 'sample-lekki-duplex', sample: true,
-    details: 'Legacy sample listing restored from the previous website version. Confirm availability, price and property details before publishing as an active listing.'
+    title: 'Sunshine Estate Land', location: 'Ipo/Abara, Port Harcourt, Rivers',
+    price: '₦1,000,000 per plot', numeric: 1, type: 'Land', status: 'ARCHIVED',
+    beds: 'Mixed use', baths: 'Land', size: '465 sqm', image: 'assets/nigeria-rivers-clearing.jpg',
+    slug: 'sunshine-estate', details: 'Past Landselar advertisement for mixed-use land at Sunshine Estate. The source marks this listing as unavailable. Images on this site are illustrative.',
+    source: 'https://nigeriapropertycentre.com/for-sale/land/mixed-use-land/rivers/port-harcourt/2143798-land'
   },
   {
-    title: '3 Bedroom Serviced Apartment', location: 'Old Ikoyi, Lagos', price: '₦12,000,000 / yr', numeric: 12,
-    type: 'Apartment', status: 'SAMPLE LISTING', beds: '3 beds', baths: '3 baths', size: '210 sqm',
-    image: 'https://images.nigeriapropertycentre.com/properties/images/3326315/06983223c2e0e6-neatly-built-3bedroom-apartment-with-bqpoolgym-in-ikoyi-for-rent-ikoyi-lagos.jpeg', slug: 'sample-ikoyi-apartment', sample: true,
-    details: 'Legacy sample listing restored from the previous website version. Confirm availability, price and property details before publishing as an active listing.'
+    title: 'Silver Park Estate Land', location: 'Eneka, Port Harcourt, Rivers',
+    price: '₦3,800,000 per plot', numeric: 3.8, type: 'Land', status: 'ARCHIVED',
+    beds: 'Residential', baths: 'Land', size: '465 sqm', image: 'assets/nigeria-unipharmland.jpg',
+    slug: 'silver-park', details: 'Past Landselar advertisement for residential land at Silver Park Estate. The source marks this listing as unavailable. Images on this site are illustrative.',
+    source: 'https://nigeriapropertycentre.com/for-sale/land/residential-land/rivers/port-harcourt/eneka/2134216-land'
   },
   {
-    title: '4 Bedroom Terrace with BQ', location: 'Ajah, Lagos', price: '₦96,500,000', numeric: 96.5,
-    type: 'Terrace', status: 'SAMPLE LISTING', beds: '4 beds', baths: '4 baths', size: '260 sqm',
-    image: 'https://www.superiteafrica.com/uploads/property_image/IMG-20250702-WA0213.jpg', slug: 'sample-ajah-terrace', sample: true,
-    details: 'Legacy sample listing restored from the previous website version. Confirm availability, price and property details before publishing as an active listing.'
+    title: 'Four Bedroom Short Let', location: 'Eliozu, Port Harcourt, Rivers',
+    price: '₦160,000 per day', numeric: 0.16, type: 'Duplex', status: 'ARCHIVED',
+    beds: '4 beds', baths: '5 baths', size: 'Short let', image: 'assets/property-ikoyi.jpg',
+    slug: 'eliozu-shortlet', details: 'Past Landselar advertisement for a four-bedroom flat off G. U. Ake Road. The source marks this listing as unavailable. Images on this site are illustrative.',
+    source: 'https://nigeriapropertycentre.com/for-rent/short-let/houses/detached-duplexes/rivers/port-harcourt/eliozu/1710348-luxury-4-bedroom-flat-with-ample-space'
   },
   {
-    title: '5 Bedroom Family Home', location: 'GRA Ikeja, Lagos', price: '₦210,000,000', numeric: 210,
-    type: 'Detached House', status: 'SAMPLE LISTING', beds: '5 beds', baths: '6 baths', size: '650 sqm',
-    image: 'https://images.nigeriapropertycentre.com/properties/images/2985476/0687ac026dee98-on-1200sqm-land-6-bedroom-mansion-plus-study2-units-of-1-bedroom-bq-detached-duplexes-for-sale-gra-ikeja-lagos.jpg', slug: 'sample-ikeja-home', sample: true,
-    details: 'Legacy sample listing restored from the previous website version. Confirm availability, price and property details before publishing as an active listing.'
+    title: 'Banga Farm Land', location: 'Okehi, Etche, Rivers',
+    price: '₦350,000 per plot', numeric: 0.35, type: 'Land', status: 'ARCHIVED',
+    beds: 'Agricultural', baths: 'Land', size: 'See source', image: 'assets/nigeria-ogoni-land.jpg',
+    slug: 'banga-farm', details: 'Past Landselar advertisement for palm plantation land in Okehi, Etche. The source marks this listing as unavailable. Images on this site are illustrative.',
+    source: 'https://nigeriapropertycentre.com/for-sale/land/commercial-land/rivers/etche/2143762-agriculture-palm-plantation'
   }
 ];
 
 const galleryItems = [
-  { title: 'Life Camp redevelopment opportunity', subtitle: 'Aerial property overview · Life Camp, Abuja', image: 'assets/life-camp-aerial.jpeg', slug: 'life-camp-compound' },
-  { title: 'Standalone duplex frontage', subtitle: 'Wuse 2 · Abuja', image: 'assets/wuse-2-front.jpeg', slug: 'wuse-2-duplex' },
-  { title: 'Courtyard view', subtitle: 'Wuse 2 · Abuja', image: 'assets/wuse-2-courtyard-1.jpeg', slug: 'wuse-2-duplex' },
-  { title: 'Courtyard and building entrance', subtitle: 'Wuse 2 · Abuja', image: 'assets/wuse-2-courtyard-2.jpeg', slug: 'wuse-2-duplex' },
-  { title: 'Residence and front gate', subtitle: 'Wuse 2 · Abuja', image: 'assets/wuse-2-gate-1.jpeg', slug: 'wuse-2-duplex' },
-  { title: 'Property exterior', subtitle: 'Wuse 2 · Abuja', image: 'assets/wuse-2-gate-2.jpeg', slug: 'wuse-2-duplex' },
-  { title: 'Duplex and street frontage', subtitle: 'Wuse 2 · Abuja', image: 'assets/wuse-2-exterior.jpeg', slug: 'wuse-2-duplex' },
+  { title: 'Greater Taf City illustration', subtitle: 'Port Harcourt', image: 'assets/property-lekki.jpg', slug: 'greater-taf-city' },
+  { title: 'Boings Mega City illustration', subtitle: 'Igwrutta Ali · Port Harcourt', image: 'assets/nigeria-cleared-land.jpg', slug: 'boings-mega-city' },
+  { title: 'Sunshine Estate land illustration', subtitle: 'Ipo/Abara · Port Harcourt', image: 'assets/nigeria-rivers-clearing.jpg', slug: 'sunshine-estate' },
+  { title: 'Silver Park land illustration', subtitle: 'Eneka · Port Harcourt', image: 'assets/nigeria-unipharmland.jpg', slug: 'silver-park' },
+  { title: 'Short let illustration', subtitle: 'Eliozu · Port Harcourt', image: 'assets/property-ikoyi.jpg', slug: 'eliozu-shortlet' },
+  { title: 'Farm land illustration', subtitle: 'Okehi · Etche', image: 'assets/nigeria-ogoni-land.jpg', slug: 'banga-farm' }
 ];
 
 const grid = document.getElementById('propertyGrid');
 function card(p) {
-  return `<div class="col-md-6 col-lg-4"><article class="property-card" role="button" tabindex="0" data-slug="${p.slug}" aria-label="View ${p.title}"><div class="property-image"><img src="${p.image}" alt="${p.title} in ${p.location}" loading="lazy"><span class="status-badge${p.sample ? ' sample-badge' : ''}">${p.status}</span><button class="favorite" type="button" aria-label="Save ${p.title}" onclick="event.stopPropagation();this.classList.toggle('saved');this.textContent=this.classList.contains('saved')?'♥':'♡'">♡</button></div><div class="property-info"><h3>${p.title}</h3><p class="property-location">⌖ &nbsp;${p.location}</p><p class="property-price">${p.price}</p><div class="property-meta"><span>▱ ${p.beds}</span><span>♧ ${p.baths}</span><span>⌗ ${p.size}</span></div></div></article></div>`;
+  return `<div class="col-md-6 col-lg-4"><article class="property-card" role="button" tabindex="0" data-slug="${p.slug}" aria-label="View ${p.title}"><div class="property-image"><img src="${p.image}" alt="${p.type === 'Land' ? 'Nigerian land photograph, illustrative only' : p.title}" loading="lazy"><span class="status-badge${p.sample ? ' sample-badge' : ''}">${p.status} · ILLUSTRATION</span><button class="favorite" type="button" aria-label="Save ${p.title}" onclick="event.stopPropagation();this.classList.toggle('saved');this.textContent=this.classList.contains('saved')?'♥':'♡'">♡</button></div><div class="property-info"><h3>${p.title}</h3><p class="property-location">⌖ &nbsp;${p.location}</p><p class="property-price">${p.price}</p><div class="property-meta"><span>▱ ${p.beds}</span><span>♧ ${p.baths}</span><span>⌗ ${p.size}</span></div></div></article></div>`;
 }
 
 function render(list) {
@@ -123,8 +110,19 @@ function showProperty(slug, imageOverride) {
   document.getElementById('modalLocation').textContent = `⌖  ${p.location}`;
   document.getElementById('modalPrice').textContent = p.price;
   document.getElementById('modalDetails').textContent = p.details;
-  document.getElementById('modalWhatsapp').textContent = 'Call Realtor Adun about this property';
-  document.getElementById('modalWhatsapp').href = 'tel:+2348135033979';
+  document.getElementById('modalWhatsapp').textContent = 'Call Landselar about this property';
+  document.getElementById('modalWhatsapp').href = 'tel:+2348167833240';
+  let sourceLink = document.getElementById('listingSource');
+  if (!sourceLink) {
+    sourceLink = document.createElement('a');
+    sourceLink.id = 'listingSource';
+    sourceLink.className = 'map-link';
+    sourceLink.target = '_blank';
+    sourceLink.rel = 'noopener noreferrer';
+    sourceLink.textContent = 'View original advertisement ↗';
+    document.getElementById('modalDetails').after(sourceLink);
+  }
+  sourceLink.href = p.source;
   modal.show();
 }
 
