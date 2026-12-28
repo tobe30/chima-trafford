@@ -3,28 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Starllish Estate Management — buy, sell, rent and invest in property. Property sales and management.">
-  <meta name="theme-color" content="#123d36">
-  <title>Starllish Estate Management | Property Sales &amp; Management</title>
-  <link rel="icon" type="image/jpeg" href="assets/starllish-logo.jpg">
-  <link rel="apple-touch-icon" href="assets/starllish-logo.jpg">
+  <meta name="description" content="DLords Property — Property sales and procurement in Abuja.">
+  <meta name="theme-color" content="#14283e">
+  <title>DLords Property | Property Sales &amp; Management</title>
+  <link rel="icon" type="image/svg+xml" href="assets/dlords-mark.svg">
+  <link rel="apple-touch-icon" href="assets/dlords-mark.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=starllish-gold-blue">
+  <link rel="stylesheet" href="styles.css?v=dlords-navy-copper">
 </head>
 <body>
   <header class="site-header">
     <nav class="navbar container-fluid px-3 px-lg-4">
-      <a class="brand d-flex align-items-center gap-3 text-decoration-none" href="#top" aria-label="Starllish Estate Management home"><span class="brand-mark"><img src="assets/starllish-logo.jpg" alt="Starllish Estate Management logo"></span><span><strong>STARLLISH ESTATE MANAGEMENT</strong><small>PROPERTY SALES · PROCUREMENT</small></span></a>
+      <a class="brand d-flex align-items-center gap-3 text-decoration-none" href="#top" aria-label="DLords Property home"><span class="brand-mark"><img src="assets/dlords-mark.svg" alt="DLords Property logo"></span><span><strong>DLORDS PROPERTY</strong><small>PROPERTY SALES · PROCUREMENT</small></span></a>
       <div class="primary-nav d-none d-lg-flex" aria-label="Main navigation"><a href="#top">Home</a><a href="#listings">Listings</a><a href="#videos">Gallery</a><a href="#about">About</a><a href="#contact">Contact</a></div>
       <div class="header-actions d-flex align-items-center gap-3">
-        <a class="btn btn-primary d-none d-sm-inline-flex" href="#contact">Contact Starllish Estate Management</a>
+        <a class="btn btn-primary d-none d-sm-inline-flex" href="#contact">Contact DLords Property</a>
         <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
       </div>
       <div class="nav-popover" id="navPopover">
-        <a href="#listings">Listings</a><a href="#videos">Property gallery</a><a href="#about">About Starllish Estate Management</a><a href="#contact">Contact</a>
+        <a href="#listings">Listings</a><a href="#videos">Property gallery</a><a href="#about">About DLords Property</a><a href="#contact">Contact</a>
       </div>
     </nav>
   </header>
@@ -36,11 +36,11 @@
         <div class="hero-copy">
           <p class="eyebrow light">PROPERTY SALES · PROCUREMENT</p>
           <h1>Find a property that feels like home.</h1>
-          <p class="hero-tagline">Residential and commercial property in Ibadan.</p>
-          <p class="hero-description">We specialise in selling properties and helping clients procure the right property. Serving Ibadan and surrounding communities.</p>
+          <p class="hero-tagline">Property services in Jabi, Abuja.</p>
+          <p class="hero-description">Explore property sales and procurement with DLords Property in Abuja. Contact us for enquiries and inspections.</p>
         </div>
         <form class="search-panel" id="propertySearch">
-          <label class="search-location"><span class="pin-icon">⌖</span><input type="search" id="locationInput" placeholder="Location e.g. Port Harcourt" aria-label="Location"></label>
+          <label class="search-location"><span class="pin-icon">⌖</span><input type="search" id="locationInput" placeholder="Location e.g. Jabi" aria-label="Location"></label>
           <select id="priceInput" aria-label="Price range"><option value="">Any price</option><option value="under1000">Under ₦1bn</option><option value="over1000">₦1bn and above</option></select>
           <select id="typeInput" aria-label="Property type"><option value="">Any property type</option><option value="Redevelopment">Redevelopment opportunity</option><option value="Duplex">Duplex</option><option value="Apartment">Apartment</option><option value="Terrace">Terrace</option><option value="Detached House">Detached house</option><option value="Land">Land</option></select>
           <button class="btn btn-primary search-submit" type="submit"><span aria-hidden="true">⌕</span> Search</button>
@@ -51,10 +51,10 @@
     <section class="listings-section section-space" id="listings">
       <div class="container">
         <div class="section-heading d-flex justify-content-between align-items-end mb-4">
-          <div><p class="eyebrow">FEATURED</p><h2>Past property advertisements</h2></div>
+          <div><p class="eyebrow">FEATURED</p><h2>Featured properties</h2></div>
           <span class="listing-count" id="listingCount">6 listings</span>
         </div>
-        <p class="sample-listing-note">These past Landselar advertisements are marked unavailable by the source. Images are illustrative.</p>
+        <p class="sample-listing-note">Contact DLords Property for current listings and inspection enquiries.</p>
         <div class="row g-4" id="propertyGrid"></div>
         <p class="no-results d-none" id="noResults">No properties match those filters. Try another location or price range.</p>
       </div>
@@ -62,8 +62,8 @@
 
     <section class="about-section section-space" id="about">
       <div class="container"><div class="row align-items-center g-5">
-        <div class="col-lg-6"><div class="about-photo-wrap"><img src="assets/starllish-about-portrait.jpg" alt="Starllish Estate Management representative" class="about-photo"><div class="photo-note"><span class="note-dot"></span> STARLLISH ESTATE MANAGEMENT</div></div></div>
-        <div class="col-lg-6 about-copy"><p class="eyebrow">ABOUT STARLLISH ESTATE MANAGEMENT</p><h2>Your trusted property partner in Ibadan.</h2><p>Starllish Estate Management specialises in property sales and procurement. Our team serves Ibadan and nearby communities with a focus on helping clients find properties that fit their needs.</p><p>Contact us to discuss a property or arrange an inspection.</p>
+        <div class="col-lg-6"><div class="about-photo-wrap"><img src="assets/dlords-mark.svg" alt="DLords Property logo" class="about-photo"><div class="photo-note"><span class="note-dot"></span> DLORDS PROPERTY</div></div></div>
+        <div class="col-lg-6 about-copy"><p class="eyebrow">ABOUT DLORDS PROPERTY</p><h2>Your property partner in Abuja.</h2><p>DLords Property specialises in property sales and procurement. We help clients explore property options in Abuja and discuss their requirements.</p><p>Contact us to discuss a property or arrange an inspection.</p>
           <div class="stats-row"><div><strong>01</strong><span>Residential</span></div><div><strong>02</strong><span>Commercial</span></div><div><strong>03</strong><span>Industrial</span></div></div>
         </div>
       </div></div>
@@ -77,21 +77,21 @@
 
     <section class="contact-section section-space" id="contact">
       <div class="container"><div class="row g-5 align-items-center">
-        <div class="col-lg-5 contact-copy"><p class="eyebrow">CONTACT</p><h2>Let’s talk about your next property move.</h2><p>Ask about a listing, arrange an inspection or discuss your property plans with Starllish Estate Management.</p>
-          <div class="contact-actions"><a class="btn btn-primary" href="tel:+2349151076353"><span>☎</span> Call Starllish Estate Management</a><a class="phone-link" href="tel:+2349151076353">0915 107 6353</a><a class="phone-link" href="https://wa.me/2348167833240">WhatsApp</a></div>
+        <div class="col-lg-5 contact-copy"><p class="eyebrow">CONTACT</p><h2>Let’s talk about your next property move.</h2><p>Ask about a listing, arrange an inspection or discuss your property plans with DLords Property.</p>
+          <div class="contact-actions"><a class="btn btn-primary" href="mailto:dlordsproperty@gmail.com">Email DLords Property</a><a class="phone-link" href="mailto:dlordsproperty@gmail.com">dlordsproperty@gmail.com</a></div>
         </div>
-        <div class="col-lg-7"><div class="map-card"><div id="contactMap" class="real-map" aria-label="Map provided for property inspection"><iframe title="Starllish Estate Management office location" src="https://maps.google.com/maps?q=Ogo+Oluwa+Shopping+Complex,+Amuloko,+Ibadan&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div><div class="office-line"><span class="office-icon">⌖</span><span><strong>Starllish Estate Management · Port Harcourt</strong><small>Ogo Oluwa Shopping Complex, along Amuloko Market, Ibadan, Nigeria</small><a class="map-link" href="https://www.google.com/maps/place/Landselar+Limited/@4.7824064,6.9833619,15.55z/data=!4m6!3m5!1s0x1069cf090bdb7463:0xd433bdf5e80c4110!8m2!3d4.7827469!4d6.9826629!16s%2Fg%2F11ty7cylmw" target="_blank" rel="noopener">Open office location ↗</a></span></div></div></div>
+        <div class="col-lg-7"><div class="map-card"><div id="contactMap" class="real-map" aria-label="Map provided for property inspection"><iframe title="DLords Property office location" src="https://maps.google.com/maps?q=Jabi,+Abuja+900108,+Nigeria&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div><div class="office-line"><span class="office-icon">⌖</span><span><strong>DLords Property · Abuja</strong><small>Jabi, Abuja 900108, Federal Capital Territory, Nigeria</small><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Jabi%2C+Abuja+900108%2C+Nigeria" target="_blank" rel="noopener">Open office location ↗</a></span></div></div></div>
       </div></div>
     </section>
   </main>
 
   <footer class="site-footer"><div class="container"><div class="row gy-4 pb-5">
-    <div class="col-lg-5 footer-brand"><a class="brand" href="#top" aria-label="Starllish Estate Management home"><span class="brand-mark"><img src="assets/starllish-logo.jpg" alt="Starllish Estate Management logo"></span><span><strong>STARLLISH ESTATE MANAGEMENT</strong><small>PROPERTY SALES &amp; PROCUREMENT</small></span></a><p>Residential · Commercial · Industrial.<br>Your next property move starts here.</p></div>
-    <div class="col-6 col-lg-3"><p class="footer-label">EXPLORE</p><a href="#listings">Property listings</a><a href="#videos">Photo gallery</a><a href="#about">About Starllish Estate Management</a></div>
-    <div class="col-6 col-lg-4"><p class="footer-label">CONTACT</p><a href="tel:+2349151076353">0915 107 6353</a><span>No. 1 Innoma Close, Eagle Island Layout, Ibadan, Oyo</span><a href="https://www.google.com/maps/place/Landselar+Limited/@4.7824064,6.9833619,15.55z/data=!4m6!3m5!1s0x1069cf090bdb7463:0xd433bdf5e80c4110!8m2!3d4.7827469!4d6.9826629!16s%2Fg%2F11ty7cylmw" target="_blank" rel="noopener">Port Harcourt · Open map ↗</a></div>
-  </div><div class="footer-bottom">© 2026 Starllish Estate Management. All rights reserved. <a class="credits-link" href="photo-credits.html">Photo credits</a></div></div></footer>
+    <div class="col-lg-5 footer-brand"><a class="brand" href="#top" aria-label="DLords Property home"><span class="brand-mark"><img src="assets/dlords-mark.svg" alt="DLords Property logo"></span><span><strong>DLORDS PROPERTY</strong><small>PROPERTY SALES &amp; PROCUREMENT</small></span></a><p>Residential · Commercial · Industrial.<br>Your next property move starts here.</p></div>
+    <div class="col-6 col-lg-3"><p class="footer-label">EXPLORE</p><a href="#listings">Property listings</a><a href="#videos">Photo gallery</a><a href="#about">About DLords Property</a></div>
+    <div class="col-6 col-lg-4"><p class="footer-label">CONTACT</p><a href="mailto:dlordsproperty@gmail.com">dlordsproperty@gmail.com</a><span>Jabi, Abuja 900108, Federal Capital Territory, Nigeria</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Jabi%2C+Abuja+900108%2C+Nigeria" target="_blank" rel="noopener">Jabi, Abuja · Open map ↗</a></div>
+  </div><div class="footer-bottom">© 2026 DLords Property. All rights reserved. </div></div></footer>
 
-  <div class="modal fade" id="propertyModal" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-image"><img id="modalImage" src="" alt=""></div><div class="modal-body"><p class="eyebrow" id="modalStatus"></p><h3 class="serif" id="modalTitle"></h3><p class="modal-location" id="modalLocation"></p><strong class="modal-price" id="modalPrice"></strong><p id="modalDetails" class="mt-3"></p><a id="modalWhatsapp" class="btn btn-primary w-100 mt-2" href="#">Call Landselar about this property</a></div></div></div></div>
+  <div class="modal fade" id="propertyModal" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-image"><img id="modalImage" src="" alt=""></div><div class="modal-body"><p class="eyebrow" id="modalStatus"></p><h3 class="serif" id="modalTitle"></h3><p class="modal-location" id="modalLocation"></p><strong class="modal-price" id="modalPrice"></strong><p id="modalDetails" class="mt-3"></p><a id="modalWhatsapp" class="btn btn-primary w-100 mt-2" href="#">Email DLords Property</a></div></div></div></div>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="app.js"></script>
 </body>

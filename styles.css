@@ -37,3 +37,16 @@
 .property-price,.phone-link,.map-link,.modal-price,.stats-row strong{color:#171b67}
 .property-card:hover{box-shadow:0 14px 32px #171b671a}
 .about-section,.contact-section{background:#f4f1e7}
+
+:root{--ink:#14283e;--navy:#14283e;--gold:#df9e68;--muted:#657381;--cream:#f3eee7;--paper:#fbf9f5;--line:#e6ddd2}
+.site-header,.site-footer,.nav-popover{background:#14283e}
+.site-header{border-bottom-color:#df9e6880}
+.brand-mark{background:#14283e;border-color:#df9e68}
+.brand small,.eyebrow,.menu-toggle span{color:#df9e68}
+.menu-toggle span,.note-dot{background:#df9e68}
+.btn-primary{--bs-btn-bg:#df9e68;--bs-btn-border-color:#df9e68;--bs-btn-color:#14283e;--bs-btn-hover-bg:#ca8752;--bs-btn-hover-border-color:#ca8752}
+.hero-shade{background:linear-gradient(90deg,rgba(20,40,62,.92),rgba(20,40,62,.63) 55%,rgba(20,40,62,.27)),linear-gradient(0deg,rgba(20,40,62,.75),transparent 55%)}
+.property-price,.phone-link,.map-link,.modal-price,.stats-row strong{color:#14283e}
+.about-section,.contact-section{background:#f3eee7}
+.about-photo[src$='dlords-mark.svg']{object-fit:contain;background:#14283e;aspect-ratio:.9;padding:12%}
+.site-header .primary-nav a:hover,.site-header .primary-nav a:focus-visible{color:#df9e68}

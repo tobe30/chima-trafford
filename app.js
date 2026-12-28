@@ -1,56 +1,12 @@
 const properties = [
-  {
-    title: 'Greater Taf City Duplex', location: 'New Airport Road, Port Harcourt, Rivers',
-    price: '₦97,000,000', numeric: 97, type: 'Duplex', status: 'ARCHIVED',
-    beds: '4 beds', baths: '5 baths', size: '465 sqm', image: 'assets/property-lekki.jpg',
-    slug: 'greater-taf-city', details: 'Past advertisement for a four-bedroom semi-detached duplex with five bathrooms and two parking spaces. The source marks it unavailable. Image is illustrative.',
-    source: 'https://nigeriapropertycentre.com/for-sale/houses/semi-detached-duplexes/rivers/port-harcourt/2133640-greater-taf-city'
-  },
-  {
-    title: 'Boings Mega City Land', location: 'Igwrutta Ali, Port Harcourt, Rivers',
-    price: '₦1,400,000–₦1,800,000 per plot', numeric: 1.4, type: 'Land', status: 'ARCHIVED',
-    beds: 'Mixed use', baths: 'Land', size: '350–450 sqm', image: 'assets/nigeria-cleared-land.jpg',
-    slug: 'boings-mega-city', details: 'Past advertisement for mixed-use land. The advertised sizes were 350 sqm and 450 sqm. The source marks it unavailable. Image is illustrative.',
-    source: 'https://nigeriapropertycentre.com/for-sale/land/mixed-use-land/rivers/port-harcourt/1815469-boings-mega-city-thoughtfully-designed'
-  },
-  {
-    title: 'Sunshine Estate Land', location: 'Ipo/Abara, Port Harcourt, Rivers',
-    price: '₦1,000,000 per plot', numeric: 1, type: 'Land', status: 'ARCHIVED',
-    beds: 'Mixed use', baths: 'Land', size: '465 sqm', image: 'assets/nigeria-rivers-clearing.jpg',
-    slug: 'sunshine-estate', details: 'Past Landselar advertisement for mixed-use land at Sunshine Estate. The source marks this listing as unavailable. Images on this site are illustrative.',
-    source: 'https://nigeriapropertycentre.com/for-sale/land/mixed-use-land/rivers/port-harcourt/2143798-land'
-  },
-  {
-    title: 'Silver Park Estate Land', location: 'Eneka, Port Harcourt, Rivers',
-    price: '₦3,800,000 per plot', numeric: 3.8, type: 'Land', status: 'ARCHIVED',
-    beds: 'Residential', baths: 'Land', size: '465 sqm', image: 'assets/nigeria-unipharmland.jpg',
-    slug: 'silver-park', details: 'Past Landselar advertisement for residential land at Silver Park Estate. The source marks this listing as unavailable. Images on this site are illustrative.',
-    source: 'https://nigeriapropertycentre.com/for-sale/land/residential-land/rivers/port-harcourt/eneka/2134216-land'
-  },
-  {
-    title: 'Four Bedroom Short Let', location: 'Eliozu, Port Harcourt, Rivers',
-    price: '₦160,000 per day', numeric: 0.16, type: 'Duplex', status: 'ARCHIVED',
-    beds: '4 beds', baths: '5 baths', size: 'Short let', image: 'assets/property-ikoyi.jpg',
-    slug: 'eliozu-shortlet', details: 'Past Landselar advertisement for a four-bedroom flat off G. U. Ake Road. The source marks this listing as unavailable. Images on this site are illustrative.',
-    source: 'https://nigeriapropertycentre.com/for-rent/short-let/houses/detached-duplexes/rivers/port-harcourt/eliozu/1710348-luxury-4-bedroom-flat-with-ample-space'
-  },
-  {
-    title: 'Banga Farm Land', location: 'Okehi, Etche, Rivers',
-    price: '₦350,000 per plot', numeric: 0.35, type: 'Land', status: 'ARCHIVED',
-    beds: 'Agricultural', baths: 'Land', size: 'See source', image: 'assets/nigeria-ogoni-land.jpg',
-    slug: 'banga-farm', details: 'Past Landselar advertisement for palm plantation land in Okehi, Etche. The source marks this listing as unavailable. Images on this site are illustrative.',
-    source: 'https://nigeriapropertycentre.com/for-sale/land/commercial-land/rivers/etche/2143762-agriculture-palm-plantation'
-  }
-];
-
-const galleryItems = [
-  { title: 'Greater Taf City illustration', subtitle: 'Port Harcourt', image: 'assets/property-lekki.jpg', slug: 'greater-taf-city' },
-  { title: 'Boings Mega City illustration', subtitle: 'Igwrutta Ali · Port Harcourt', image: 'assets/nigeria-cleared-land.jpg', slug: 'boings-mega-city' },
-  { title: 'Sunshine Estate land illustration', subtitle: 'Ipo/Abara · Port Harcourt', image: 'assets/nigeria-rivers-clearing.jpg', slug: 'sunshine-estate' },
-  { title: 'Silver Park land illustration', subtitle: 'Eneka · Port Harcourt', image: 'assets/nigeria-unipharmland.jpg', slug: 'silver-park' },
-  { title: 'Short let illustration', subtitle: 'Eliozu · Port Harcourt', image: 'assets/property-ikoyi.jpg', slug: 'eliozu-shortlet' },
-  { title: 'Farm land illustration', subtitle: 'Okehi · Etche', image: 'assets/nigeria-ogoni-land.jpg', slug: 'banga-farm' }
-];
+  { title: 'Lekki House', location: 'Lekki, Lagos', image: 'assets/property-lekki.jpg', slug: 'lekki-house' },
+  { title: 'Ikoyi Apartment', location: 'Ikoyi, Lagos', image: 'assets/property-ikoyi.jpg', slug: 'ikoyi-apartment' },
+  { title: 'Ajah Residence', location: 'Ajah, Lagos', image: 'assets/property-ajah.jpg', slug: 'ajah-residence' },
+  { title: 'Ikeja Family Home', location: 'Ikeja, Lagos', image: 'assets/property-ikeja.jpg', slug: 'ikeja-home' },
+  { title: 'Epe Home', location: 'Epe, Lagos', image: 'assets/property-epe.jpg', slug: 'epe-home' },
+  { title: 'Sangotedo Residence', location: 'Sangotedo, Lagos', image: 'assets/property-sangotedo.jpg', slug: 'sangotedo-residence' }
+].map(p => ({ ...p, type: p.slug === 'ikoyi-apartment' ? 'Apartment' : 'Detached House', status: 'EXAMPLE', beds: 'Enquire', baths: 'Shortlet enquiry', size: 'Illustrative', price: 'Price on enquiry', numeric: 0, details: 'Illustrative housing example for shortlet enquiries. Confirm location, amenities, rates and availability with DLords Property.' }));
+const galleryItems = properties.map(p => ({ title: p.title, subtitle: p.location + ' · Illustrative photo', image: p.image, slug: p.slug }));
 
 const grid = document.getElementById('propertyGrid');
 function card(p) {
@@ -64,7 +20,13 @@ function render(list) {
 }
 
 render(properties);
+if (!properties.length) {
+  document.getElementById('noResults').textContent = 'No properties are listed yet. Email DLords Property for current options.';
+  document.getElementById('noResults').classList.remove('d-none');
+}
 document.getElementById('videoGrid').innerHTML = galleryItems.map(item => `<div class="col-md-6 col-lg-4"><article class="video-card gallery-card" role="button" tabindex="0" data-slug="${item.slug}"><div class="video-thumb"><img src="${item.image}" alt="${item.title}" loading="lazy"></div><div class="video-info"><h3>${item.title}</h3><p>${item.subtitle}</p></div></article></div>`).join('');
+
+if (!galleryItems.length) document.getElementById('videoGrid').innerHTML = '<p class="video-note">Property photos will appear here when listings are added.</p>';
 
 document.getElementById('propertySearch').addEventListener('submit', event => {
   event.preventDefault();
@@ -110,8 +72,9 @@ function showProperty(slug, imageOverride) {
   document.getElementById('modalLocation').textContent = `⌖  ${p.location}`;
   document.getElementById('modalPrice').textContent = p.price;
   document.getElementById('modalDetails').textContent = p.details;
-  document.getElementById('modalWhatsapp').textContent = 'Call Landselar about this property';
-  document.getElementById('modalWhatsapp').href = 'tel:+2348167833240';
+  document.getElementById('modalWhatsapp').textContent = 'Email DLords Property';
+  document.getElementById('modalWhatsapp').href = 'mailto:dlordsproperty@gmail.com';
+  if (p.source) {
   let sourceLink = document.getElementById('listingSource');
   if (!sourceLink) {
     sourceLink = document.createElement('a');
@@ -123,6 +86,7 @@ function showProperty(slug, imageOverride) {
     document.getElementById('modalDetails').after(sourceLink);
   }
   sourceLink.href = p.source;
+  }
   modal.show();
 }
 
