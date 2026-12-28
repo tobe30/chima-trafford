@@ -1,10 +1,10 @@
 const properties = [
-  { title: 'Lekki House', location: 'Lekki, Lagos', image: 'assets/property-lekki.jpg', slug: 'lekki-house' },
-  { title: 'Ikoyi Apartment', location: 'Ikoyi, Lagos', image: 'assets/property-ikoyi.jpg', slug: 'ikoyi-apartment' },
-  { title: 'Ajah Residence', location: 'Ajah, Lagos', image: 'assets/property-ajah.jpg', slug: 'ajah-residence' },
-  { title: 'Ikeja Family Home', location: 'Ikeja, Lagos', image: 'assets/property-ikeja.jpg', slug: 'ikeja-home' },
-  { title: 'Epe Home', location: 'Epe, Lagos', image: 'assets/property-epe.jpg', slug: 'epe-home' },
-  { title: 'Sangotedo Residence', location: 'Sangotedo, Lagos', image: 'assets/property-sangotedo.jpg', slug: 'sangotedo-residence' }
+  { title: 'Abuja House', location: 'Abuja, FCT', image: 'assets/property-lekki.jpg', slug: 'lekki-house' },
+  { title: 'Abuja Apartment', location: 'Abuja, FCT', image: 'assets/property-ikoyi.jpg', slug: 'ikoyi-apartment' },
+  { title: 'Abuja Residence', location: 'Abuja, FCT', image: 'assets/property-ajah.jpg', slug: 'ajah-residence' },
+  { title: 'Abuja Family Home', location: 'Abuja, FCT', image: 'assets/property-ikeja.jpg', slug: 'ikeja-home' },
+  { title: 'Abuja Home', location: 'Abuja, FCT', image: 'assets/property-epe.jpg', slug: 'epe-home' },
+  { title: 'Abuja Shortlet Residence', location: 'Abuja, FCT', image: 'assets/property-sangotedo.jpg', slug: 'sangotedo-residence' }
 ].map(p => ({ ...p, type: p.slug === 'ikoyi-apartment' ? 'Apartment' : 'Detached House', status: 'EXAMPLE', beds: 'Enquire', baths: 'Shortlet enquiry', size: 'Illustrative', price: 'Price on enquiry', numeric: 0, details: 'Illustrative housing example for shortlet enquiries. Confirm location, amenities, rates and availability with DLords Property.' }));
 const galleryItems = properties.map(p => ({ title: p.title, subtitle: p.location + ' · Illustrative photo', image: p.image, slug: p.slug }));
 
