@@ -1,16 +1,16 @@
 const properties = [
-  { title: 'Abuja House', location: 'Abuja, FCT', image: 'assets/property-lekki.jpg', slug: 'lekki-house' },
-  { title: 'Abuja Apartment', location: 'Abuja, FCT', image: 'assets/property-ikoyi.jpg', slug: 'ikoyi-apartment' },
-  { title: 'Abuja Residence', location: 'Abuja, FCT', image: 'assets/property-ajah.jpg', slug: 'ajah-residence' },
-  { title: 'Abuja Family Home', location: 'Abuja, FCT', image: 'assets/property-ikeja.jpg', slug: 'ikeja-home' },
-  { title: 'Abuja Home', location: 'Abuja, FCT', image: 'assets/property-epe.jpg', slug: 'epe-home' },
-  { title: 'Abuja Shortlet Residence', location: 'Abuja, FCT', image: 'assets/property-sangotedo.jpg', slug: 'sangotedo-residence' }
-].map(p => ({ ...p, type: p.slug === 'ikoyi-apartment' ? 'Apartment' : 'Detached House', status: 'EXAMPLE', beds: 'Enquire', baths: 'Shortlet enquiry', size: 'Illustrative', price: 'Price on enquiry', numeric: 0, details: 'Illustrative housing example for shortlet enquiries. Confirm location, amenities, rates and availability with DLords Property.' }));
-const galleryItems = properties.map(p => ({ title: p.title, subtitle: p.location + ' · Illustrative photo', image: p.image, slug: p.slug }));
+  { title: 'Milano Residence', view: 'Tower exterior', location: 'Bole Atlas, Addis Ababa' },
+  { title: 'Milano Residence', view: 'Three bedroom living room', location: 'Bole Atlas, Addis Ababa' },
+  { title: 'Milano Residence', view: 'Three bedroom kitchen', location: 'Bole Atlas, Addis Ababa' },
+  { title: 'Kefita Apartments', view: 'Duplex interior', location: 'Addis Ababa, Ethiopia' },
+  { title: 'Kefita Apartments', view: 'Four bedroom living room', location: 'Addis Ababa, Ethiopia' },
+  { title: 'Kefita Apartments', view: 'One bedroom interior', location: 'Addis Ababa, Ethiopia' }
+].map((p, i) => ({ ...p, title: p.title + ' · ' + p.view, image: 'assets/ethiopia-apartment-' + (i + 1) + '.jpg', slug: 'ethiopia-apartment-' + (i + 1), type: 'Apartment', status: 'RENDERING', beds: 'Enquire', baths: 'Enquire', size: 'Addis Ababa', price: 'Price on enquiry', numeric: 0, details: 'Architectural rendering of ' + p.view.toLowerCase() + ' at ' + p.title + '. Contact YonathanAbay Homes Realestate to confirm availability and pricing.' }));
+const galleryItems = properties.map(p => ({ title: p.title, subtitle: p.location + ' · Architectural rendering', image: p.image, slug: p.slug }));
 
 const grid = document.getElementById('propertyGrid');
 function card(p) {
-  return `<div class="col-md-6 col-lg-4"><article class="property-card" role="button" tabindex="0" data-slug="${p.slug}" aria-label="View ${p.title}"><div class="property-image"><img src="${p.image}" alt="${p.type === 'Land' ? 'Nigerian land photograph, illustrative only' : p.title}" loading="lazy"><span class="status-badge${p.sample ? ' sample-badge' : ''}">${p.status} · ILLUSTRATION</span><button class="favorite" type="button" aria-label="Save ${p.title}" onclick="event.stopPropagation();this.classList.toggle('saved');this.textContent=this.classList.contains('saved')?'♥':'♡'">♡</button></div><div class="property-info"><h3>${p.title}</h3><p class="property-location">⌖ &nbsp;${p.location}</p><p class="property-price">${p.price}</p><div class="property-meta"><span>▱ ${p.beds}</span><span>♧ ${p.baths}</span><span>⌗ ${p.size}</span></div></div></article></div>`;
+  return `<div class="col-md-6 col-lg-4"><article class="property-card" role="button" tabindex="0" data-slug="${p.slug}" aria-label="View ${p.title}"><div class="property-image"><img src="${p.image}" alt="${p.type === 'Land' ? 'Architectural rendering' : p.title}" loading="lazy"><span class="status-badge${p.sample ? ' sample-badge' : ''}">${p.status}</span><button class="favorite" type="button" aria-label="Save ${p.title}" onclick="event.stopPropagation();this.classList.toggle('saved');this.textContent=this.classList.contains('saved')?'♥':'♡'">♡</button></div><div class="property-info"><h3>${p.title}</h3><p class="property-location">⌖ &nbsp;${p.location}</p><p class="property-price">${p.price}</p><div class="property-meta"><span>▱ ${p.beds}</span><span>♧ ${p.baths}</span><span>⌗ ${p.size}</span></div></div></article></div>`;
 }
 
 function render(list) {
@@ -21,7 +21,7 @@ function render(list) {
 
 render(properties);
 if (!properties.length) {
-  document.getElementById('noResults').textContent = 'No properties are listed yet. Email DLords Property for current options.';
+  document.getElementById('noResults').textContent = 'No properties are listed yet. Email YonathanAbay Homes Realestate for current options.';
   document.getElementById('noResults').classList.remove('d-none');
 }
 document.getElementById('videoGrid').innerHTML = galleryItems.map(item => `<div class="col-md-6 col-lg-4"><article class="video-card gallery-card" role="button" tabindex="0" data-slug="${item.slug}"><div class="video-thumb"><img src="${item.image}" alt="${item.title}" loading="lazy"></div><div class="video-info"><h3>${item.title}</h3><p>${item.subtitle}</p></div></article></div>`).join('');
@@ -72,8 +72,8 @@ function showProperty(slug, imageOverride) {
   document.getElementById('modalLocation').textContent = `⌖  ${p.location}`;
   document.getElementById('modalPrice').textContent = p.price;
   document.getElementById('modalDetails').textContent = p.details;
-  document.getElementById('modalWhatsapp').textContent = 'Email DLords Property';
-  document.getElementById('modalWhatsapp').href = 'mailto:dlordsproperty@gmail.com';
+  document.getElementById('modalWhatsapp').textContent = 'Email YonathanAbay Homes Realestate';
+  document.getElementById('modalWhatsapp').href = 'mailto:lucky2123man@gmail.com';
   if (p.source) {
   let sourceLink = document.getElementById('listingSource');
   if (!sourceLink) {
