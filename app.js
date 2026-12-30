@@ -1,12 +1,9 @@
 const properties = [
-  { title: 'Milano Residence', view: 'Tower exterior', location: 'Bole Atlas, Addis Ababa' },
-  { title: 'Milano Residence', view: 'Three bedroom living room', location: 'Bole Atlas, Addis Ababa' },
-  { title: 'Milano Residence', view: 'Three bedroom kitchen', location: 'Bole Atlas, Addis Ababa' },
-  { title: 'Kefita Apartments', view: 'Duplex interior', location: 'Addis Ababa, Ethiopia' },
-  { title: 'Kefita Apartments', view: 'Four bedroom living room', location: 'Addis Ababa, Ethiopia' },
-  { title: 'Kefita Apartments', view: 'One bedroom interior', location: 'Addis Ababa, Ethiopia' }
-].map((p, i) => ({ ...p, title: p.title + ' · ' + p.view, image: 'assets/ethiopia-apartment-' + (i + 1) + '.jpg', slug: 'ethiopia-apartment-' + (i + 1), type: 'Apartment', status: 'RENDERING', beds: 'Enquire', baths: 'Enquire', size: 'Addis Ababa', price: 'Price on enquiry', numeric: 0, details: 'Architectural rendering of ' + p.view.toLowerCase() + ' at ' + p.title + '. Contact YonathanAbay Homes Realestate to confirm availability and pricing.' }));
-const galleryItems = properties.map(p => ({ title: p.title, subtitle: p.location + ' · Architectural rendering', image: p.image, slug: p.slug }));
+  'Venice apartment · Living area', 'Miami apartment · Living area',
+  'Paris apartment · Living area', 'Vegas apartment · Living area',
+  'Venice apartment · Interior', 'Miami apartment · Interior'
+].map((title, i) => ({ title, image: 'assets/atoi-apartment-' + (i + 1) + '.jpg', location: 'Abuja, Nigeria', slug: 'apartment-' + i, type: 'Apartment', status: 'REFERENCE PHOTO', beds: 'Enquire', baths: 'Enquire', size: 'Abuja', price: 'Enquire for details', numeric: 0, details: 'Reference photo from Terranova Residence, Wuse 2, Abuja. Contact ATOI for current property availability and details.' }));
+const galleryItems = properties.map(p => ({ title: p.title, subtitle: p.location, image: p.image, slug: p.slug }));
 
 const grid = document.getElementById('propertyGrid');
 function card(p) {
@@ -21,7 +18,7 @@ function render(list) {
 
 render(properties);
 if (!properties.length) {
-  document.getElementById('noResults').textContent = 'No properties are listed yet. Email YonathanAbay Homes Realestate for current options.';
+  document.getElementById('noResults').textContent = 'No properties are listed yet. Call ATOI Nigeria Limited for current options.';
   document.getElementById('noResults').classList.remove('d-none');
 }
 document.getElementById('videoGrid').innerHTML = galleryItems.map(item => `<div class="col-md-6 col-lg-4"><article class="video-card gallery-card" role="button" tabindex="0" data-slug="${item.slug}"><div class="video-thumb"><img src="${item.image}" alt="${item.title}" loading="lazy"></div><div class="video-info"><h3>${item.title}</h3><p>${item.subtitle}</p></div></article></div>`).join('');
@@ -72,8 +69,8 @@ function showProperty(slug, imageOverride) {
   document.getElementById('modalLocation').textContent = `⌖  ${p.location}`;
   document.getElementById('modalPrice').textContent = p.price;
   document.getElementById('modalDetails').textContent = p.details;
-  document.getElementById('modalWhatsapp').textContent = 'Email YonathanAbay Homes Realestate';
-  document.getElementById('modalWhatsapp').href = 'mailto:lucky2123man@gmail.com';
+  document.getElementById('modalWhatsapp').textContent = 'Call ATOI Nigeria Limited';
+  document.getElementById('modalWhatsapp').href = 'tel:+2348150947455';
   if (p.source) {
   let sourceLink = document.getElementById('listingSource');
   if (!sourceLink) {

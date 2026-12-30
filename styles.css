@@ -130,3 +130,36 @@
   .search-panel{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr) auto;align-items:center}
   .search-submit{grid-column:auto;width:auto;min-width:102px;min-height:44px}
 }
+
+:root{--ink:#081e4c;--navy:#071d4d;--gold:#efb800;--cream:#f5f1e5;--paper:#fbfaf5;--line:#e9dfc1}
+.site-header,.site-footer,.nav-popover,.brand-mark{background:#071d4d}
+.site-header{border-bottom-color:#efb800}
+.brand-mark,.menu-toggle,.nav-popover{border-color:#efb800}
+.brand-mark img{object-fit:contain;background:#fff}
+.brand small,.site-footer .brand small,.footer-label,.site-header .primary-nav a:hover{color:#ffe16a}
+.menu-toggle span,.note-dot{background:#efb800}
+.eyebrow{color:#8a6200}.eyebrow.light{color:#ffe16a}
+.btn-primary,.site-header .btn-primary,.hero .search-submit{--bs-btn-bg:#efb800;--bs-btn-border-color:#efb800;--bs-btn-color:#071d4d;--bs-btn-hover-bg:#dca900;--bs-btn-hover-border-color:#dca900;--bs-btn-hover-color:#071d4d}
+.hero{background-image:url('assets/atoi-hero.jpg');background-position:center}
+.hero-shade{background:linear-gradient(90deg,rgba(7,29,77,.96),rgba(7,29,77,.72) 55%,rgba(7,29,77,.28)),linear-gradient(0deg,rgba(7,29,77,.75),transparent 55%)}
+.property-price,.phone-link,.map-link,.modal-price,.stats-row strong{color:#071d4d}
+.about-section,.contact-section{background:#f5f1e5}
+.about-photo[src$='atoi-portrait.jpg']{padding:0;object-fit:cover;aspect-ratio:.9}
+
+.about-photo[src$='atoi-portrait.jpg']{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;object-position:center;border-radius:14px;background:#e8e7e0}
+.about-photo-wrap{max-width:430px}
+.property-image img,.video-thumb img{object-fit:cover;object-position:center}
+
+.hero{background-color:#071d4d;background-image:url('assets/atoi-apartment-1.jpg');background-size:auto 100%;background-position:right center;background-repeat:no-repeat}
+.hero-shade{background:linear-gradient(90deg,#071d4d 0%,rgba(7,29,77,.96) 30%,rgba(7,29,77,.68) 53%,rgba(7,29,77,.12) 82%),linear-gradient(0deg,rgba(7,29,77,.38),transparent 45%)}
+@media(max-width:767.98px){
+  .hero{background-size:cover;background-position:center 42%}
+  .hero-shade{background:linear-gradient(90deg,rgba(7,29,77,.91),rgba(7,29,77,.68)),linear-gradient(0deg,rgba(7,29,77,.65),transparent 60%)}
+}
+
+.hero{background-image:url('assets/atoi-hero-wide.jpg');background-size:cover;background-position:center 48%;background-repeat:no-repeat}
+.hero-shade{background:linear-gradient(90deg,rgba(7,29,77,.82),rgba(7,29,77,.54) 42%,rgba(7,29,77,.12) 78%),linear-gradient(0deg,rgba(7,29,77,.45),transparent 55%)}
+@media(max-width:767.98px){
+  .hero{background-size:cover;background-position:42% center}
+  .hero-shade{background:linear-gradient(90deg,rgba(7,29,77,.85),rgba(7,29,77,.57)),linear-gradient(0deg,rgba(7,29,77,.55),transparent 60%)}
+}
