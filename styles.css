@@ -163,3 +163,13 @@
   .hero{background-size:cover;background-position:42% center}
   .hero-shade{background:linear-gradient(90deg,rgba(7,29,77,.85),rgba(7,29,77,.57)),linear-gradient(0deg,rgba(7,29,77,.55),transparent 60%)}
 }
+
+:root{--ink:#12263f;--navy:#12263f;--gold:#c5a76b;--cream:#f4efe5;--paper:#faf9f5}
+.site-header,.site-footer,.nav-popover,.brand-mark{background:#12263f}
+.site-header{border-bottom-color:#c5a76b}
+.brand-mark img{background:transparent}
+.btn-primary,.site-header .btn-primary,.hero .search-submit{--bs-btn-bg:#c5a76b;--bs-btn-border-color:#c5a76b;--bs-btn-color:#12263f;--bs-btn-hover-bg:#b5985d;--bs-btn-hover-border-color:#b5985d}
+.about-photo[src$='chima-trafford-mark.svg']{padding:15%;background:#12263f;aspect-ratio:1;object-fit:contain}
+
+.about-photo[src$='chima-trafford-portrait.jpg']{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;object-position:center;padding:0}
+

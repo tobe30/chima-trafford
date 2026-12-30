@@ -1,9 +1,9 @@
+const worksLayout = { title: 'Works Layout Luxury Duplex', location: 'Works Layout, Owerri, Imo State', type: 'Duplex', beds: '4 beds', baths: '8 units', size: 'C of O / POA', price: '₦290M per unit', numeric: 290, status: 'ILLUSTRATIVE PHOTO', details: 'Facebook post describes eight four-bedroom luxury duplex units in a planned estate. Advertised features include air conditioners, microwave, gas cooker, solar power, spacious living room and master bedroom, and BQ. Title stated as C of O and POA. Images are illustrative references and do not show the advertised property. Confirm details and availability directly.' };
 const properties = [
-  'Venice apartment · Living area', 'Miami apartment · Living area',
-  'Paris apartment · Living area', 'Vegas apartment · Living area',
-  'Venice apartment · Interior', 'Miami apartment · Interior'
-].map((title, i) => ({ title, image: 'assets/atoi-apartment-' + (i + 1) + '.jpg', location: 'Abuja, Nigeria', slug: 'apartment-' + i, type: 'Apartment', status: 'REFERENCE PHOTO', beds: 'Enquire', baths: 'Enquire', size: 'Abuja', price: 'Enquire for details', numeric: 0, details: 'Reference photo from Terranova Residence, Wuse 2, Abuja. Contact ATOI for current property availability and details.' }));
-const galleryItems = properties.map(p => ({ title: p.title, subtitle: p.location, image: p.image, slug: p.slug }));
+  'Exterior reference', 'Living room reference', 'Kitchen reference',
+  'Interior reference', 'Lounge reference', 'Bedroom reference'
+].map((view, i) => ({ ...worksLayout, title: worksLayout.title + ' · ' + view, image: 'assets/atoi-apartment-' + (i + 1) + '.jpg', slug: 'works-layout-view-' + (i + 1) }));
+const galleryItems = properties.map(p => ({ title: p.title, subtitle: 'Illustrative apartment image', image: p.image, slug: p.slug }));
 
 const grid = document.getElementById('propertyGrid');
 function card(p) {
@@ -18,7 +18,7 @@ function render(list) {
 
 render(properties);
 if (!properties.length) {
-  document.getElementById('noResults').textContent = 'No properties are listed yet. Call ATOI Nigeria Limited for current options.';
+  document.getElementById('noResults').textContent = 'No properties match your search.';
   document.getElementById('noResults').classList.remove('d-none');
 }
 document.getElementById('videoGrid').innerHTML = galleryItems.map(item => `<div class="col-md-6 col-lg-4"><article class="video-card gallery-card" role="button" tabindex="0" data-slug="${item.slug}"><div class="video-thumb"><img src="${item.image}" alt="${item.title}" loading="lazy"></div><div class="video-info"><h3>${item.title}</h3><p>${item.subtitle}</p></div></article></div>`).join('');
@@ -69,8 +69,8 @@ function showProperty(slug, imageOverride) {
   document.getElementById('modalLocation').textContent = `⌖  ${p.location}`;
   document.getElementById('modalPrice').textContent = p.price;
   document.getElementById('modalDetails').textContent = p.details;
-  document.getElementById('modalWhatsapp').textContent = 'Call ATOI Nigeria Limited';
-  document.getElementById('modalWhatsapp').href = 'tel:+2348150947455';
+  document.getElementById('modalWhatsapp').textContent = 'Call Chima & Trafford Nigeria Limited';
+  document.getElementById('modalWhatsapp').href = 'tel:+2348167511340';
   if (p.source) {
   let sourceLink = document.getElementById('listingSource');
   if (!sourceLink) {
